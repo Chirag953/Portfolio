@@ -84,7 +84,7 @@
   color: #555546;
 }
 
-/* Responsive */
+
 @media (max-width: 900px) {
   .project-card,
   .project-card.reverse {

@@ -1,9 +1,9 @@
-/* Smooth scroll for anchor links */
+
 html {
   scroll-behavior: smooth;
 }
 
-/* Navbar base */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -17,7 +17,6 @@ html {
   box-shadow: 0 1px 0 rgba(0,0,0,0.04);
 }
 
-/* Brand */
 .logo {
   font-size: 20px;
   font-weight: 700;
@@ -32,7 +31,7 @@ html {
   outline: none;
 }
 
-/* Nav links (desktop) */
+
 .nav-links {
   list-style: none;
   display: flex;
@@ -42,7 +41,7 @@ html {
   align-items: center;
 }
 
-/* Link style */
+
 .nav-links a {
   color: #111;
   text-decoration: none;
@@ -60,7 +59,7 @@ html {
   outline: none;
 }
 
-/* Toggle button (hidden on desktop) */
+
 .nav-toggle {
   display: none;
   background: none;
@@ -76,7 +75,6 @@ html {
   outline: 2px solid rgba(0,188,212,0.22);
 }
 
-/* Backdrop for mobile menu */
 .backdrop {
   position: fixed;
   inset: 0;
@@ -92,7 +90,7 @@ html {
   pointer-events: auto;
 }
 
-/* ------------------- Mobile styles ------------------- */
+
 @media (max-width: 900px) {
   .nav-toggle {
     display: inline-flex;
@@ -100,7 +98,6 @@ html {
     justify-content: center;
   }
 
-  /* hide desktop inline list visually — we'll slide-in a panel */
   .nav-links {
     position: fixed;
     right: 0;
@@ -113,13 +110,13 @@ html {
     align-items: flex-start;
     padding: 64px 22px;
     gap: 18px;
-    transform: translateX(110%); /* hidden by default */
+    transform: translateX(110%); 
     transition: transform .28s cubic-bezier(.2,.9,.2,1), box-shadow .2s;
     box-shadow: -12px 30px 40px rgba(4,12,24,0.08);
     z-index: 1100;
   }
 
-  /* When open --> slide in */
+
   .nav-links.open {
     transform: translateX(0);
   }
@@ -137,13 +134,13 @@ html {
     color: #111;
   }
 
-  /* center align brand and slightly reduce padding */
+  
   .navbar {
     padding: 12px 18px;
   }
 }
 
-/* Further small screens tweak */
+
 @media (max-width: 420px) {
   .nav-links {
     width: 88%;
@@ -160,7 +157,7 @@ html {
   }
 }
 
-/* Accessibility: visible focus */
+
 a:focus,
 button:focus {
   outline: 3px solid rgba(0,188,212,0.16);

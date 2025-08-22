@@ -66,9 +66,9 @@
   color: #ffffff;
 }
 
-/* 👇 Force last card (Tools) to center under grid */
+
 .last-card {
-  grid-column: 1 / -1; /* spans full width */
+  grid-column: 1 / -1; 
   justify-self: center;
-  width: 50%; /* shrink size so it looks centered */
+  width: 50%; 
 }

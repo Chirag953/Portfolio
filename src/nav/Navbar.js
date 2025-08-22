@@ -5,7 +5,7 @@ import "./navbar.css";
 function Navbar() {
   const [open, setOpen] = useState(false);
 
-  // Close on Escape key
+ 
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === "Escape") setOpen(false);
@@ -14,7 +14,7 @@ function Navbar() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  // Close menu when resizing to desktop
+  
   useEffect(() => {
     const onResize = () => {
       if (window.innerWidth > 900 && open) setOpen(false);
@@ -38,7 +38,7 @@ function Navbar() {
           Chirag.dev
         </a>
 
-        {/* Desktop links */}
+     
         <ul className={`nav-links ${open ? "open" : ""}`} id="mobile-menu" aria-hidden={!open}>
           {links.map((l) => (
             <li key={l.href}>
@@ -53,7 +53,7 @@ function Navbar() {
           ))}
         </ul>
 
-        {/* Toggle button (visible on small screens) */}
+      
         <button
           className="nav-toggle"
           aria-controls="mobile-menu"
@@ -65,7 +65,7 @@ function Navbar() {
         </button>
       </nav>
 
-      {/* Backdrop when mobile menu is open */}
+      
       <div
         className={`backdrop ${open ? "show" : ""}`}
         onClick={() => setOpen(false)}

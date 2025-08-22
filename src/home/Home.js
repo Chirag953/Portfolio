@@ -49,7 +49,7 @@ function Home({
   return (
     <section id="home" className="hero">
       <div className="hero-inner">
-        {/* LEFT: text */}
+        
         <div className="hero-left">
           <h1 className="hero-name">
             <span className="type">{displayName}</span><span className="cursor" aria-hidden>│</span>
@@ -67,7 +67,7 @@ function Home({
           </div>
         </div>
 
-        {/* RIGHT: photo + resume buttons */}
+      
         <div className="hero-right">
           <div className="photo-wrap">
             <img src={profilephoto} alt={`${name} profile`} className="photo" />

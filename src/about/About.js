@@ -9,14 +9,14 @@ function About({
   return (
     <section id="about" className="about-section">
       <div className="about-inner">
-        {/* LEFT: image + circular badge */}
+        
         <div className="about-left">
           <div className="about-image-wrap">
             <img src={pro_photo} alt="About visual" className="about-image" />
           </div>
         </div>
 
-        {/* RIGHT: text */}
+       
         <div className="about-right">
           <div className="about-label">ABOUT ME</div>
           <h2 className="about-heading">

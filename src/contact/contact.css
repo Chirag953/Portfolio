@@ -17,15 +17,13 @@
   color: #6b7280;
 }
 
-/* layout */
 .contact-info {
   display: flex;
   justify-content: center;
   gap: 15px;
-  flex-wrap: wrap; /* allows wrapping on small screens */
+  flex-wrap: wrap; 
 }
 
-/* item */
 .contact-item {
   display: inline-flex;
   align-items: center;
@@ -42,7 +40,7 @@
   justify-content: center;
 }
 
-/* hover / focus */
+
 .contact-item:hover,
 .contact-item:focus {
   background: #2563eb;
@@ -51,12 +49,10 @@
   outline: none;
 }
 
-/* keyboard focus visible */
 .contact-item:focus-visible {
   box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
 }
 
-/* responsive */
 @media (max-width: 880px) {
   .contact-info {
     flex-direction: column;

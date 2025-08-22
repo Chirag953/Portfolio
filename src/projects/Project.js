@@ -9,7 +9,7 @@ const projects = [
     title: "Know Your Road 🛣️",
     description:
       "Know Your Road is a web app that lets users scan QR codes on roads to instantly view details like project cost, contractors, and officials involved. I am leading this project, and it’s currently a work in progress.",
-    image: kyr, // put your image in public/projects/
+    image: kyr, 
     tech: ["MERN", "Tailwind"],
     code: "https://github.com/Chirag953/Know-Your-Road",
     // demo: "https://yourdemo.com/car-rental",
@@ -48,12 +48,12 @@ function Project() {
             className={`project-card ${index % 2 === 1 ? "reverse" : ""}`}
             key={index}
           >
-            {/* Left/Right: Image */}
+           
             <div className="project-image">
               <img src={project.image} alt={project.title} />
             </div>
 
-            {/* Description */}
+            
             <div className="project-info">
               <h3>{project.title}</h3>
               <p>{project.description}</p>
